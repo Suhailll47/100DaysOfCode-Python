@@ -1,0 +1,17 @@
+from functools import total_ordering
+
+student_heights = input("input a list of student height ").split()
+for n in range(0, len(student_heights)):
+    student_heights[n] = int(student_heights[n])
+print(student_heights)
+
+
+total_height = sum(student_heights)
+for height in student_heights:
+    total_height += height
+print(total_height)
+
+
+number_of_student = len(student_heights)
+average_height = round(total_height/ number_of_student)
+print(average_height)
